@@ -1,20 +1,20 @@
 {
-  "name": "capo_cloudfront",
-  "package": "capo-cloudfront",
-  "version": "1.0.0",
-  "title": "مكتبة capo_cloudfront — مكتبة capo_cloudfront للغة APL للغة APL",
-  "description": "مكتبة capo_cloudfront للغة APL. كلمات عربية للغة APL تلف حزمة capo_cloudfront.",
-  "entry": "capo_cloudfront_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "capo-cloudfront"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "capo_cloudfront"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-capo_cloudfront"
+ "name": "capo_cloudfront",
+ "package": "capo-cloudfront",
+ "version": "1.0.0",
+ "title": "مكتبة capo_cloudfront للغة APL",
+ "description": "مكتبة capo_cloudfront للغة APL. كلمات عربية للغة APL تلف حزمة capo_cloudfront.",
+ "entry": "capo_cloudfront_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "capo-cloudfront"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "capo_cloudfront"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-capo_cloudfront"
 }
